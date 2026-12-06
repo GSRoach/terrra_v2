@@ -1,0 +1,540 @@
+{
+  "project": "TERRA",
+  "baselineDate": "2026-11-25",
+  "optimizedDate": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "method": {
+    "browser": "Microsoft Edge headless, 158.0.4370.33",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, ANGLE D3D11",
+    "viewport": {
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1
+    },
+    "production": "Next.js 16.4.6, MapLibre GL JS 6.19.0; original workspace vs optimized workspace; no Git history",
+    "buildEnvironment": "Baseline built with Node 26.13.1 and a temporary build-only worker-thread override. Optimized browser benchmark built with Node 22.23.5 and supported worker threads. Both served with next start. No forced strategy in the delivered config.",
+    "suite": "Three fresh browser contexts in one Edge process per version. Both sides abort only the existing Esri tile requests, exercising local vector fallback. No throttling. Playwright request routing disables HTTP cache in this scenario.",
+    "operations": [
+      "Navigate to / and observe data-earth-status=ready, wait 350 ms",
+      "Enable spin, measure for four seconds, disable spin",
+      "Drag from (638,480) with 30 horizontal steps of 3 CSS px, 12 px sinusoidal vertical offsets and 16 ms pauses; release and wait 500 ms",
+      "Wheel deltaY -280 and wait 750 ms",
+      "Open Atlas / Countries and count flag requests after the first row is visible plus 500 ms",
+      "Select China, wait for admin metadata, close profile, reset view, search 北京 in Chinese, select with Enter, restore English and compare map canvas identity"
+    ],
+    "metrics": {
+      "ready": "ms since navigation until the toolbar/map is available; separate live runs include satellite network and use a fresh browser process",
+      "fcp": "first-contentful-paint (ms)",
+      "js": "Sum of decodedBodySize for page ResourceTiming entries whose pathname ends in .js; excludes worker bytes and compression",
+      "taskMs": "CDP Performance.TaskDuration delta in ms",
+      "scriptMs": "CDP Performance.ScriptDuration delta in ms",
+      "p95": "95th percentile of main-window rAF intervals in ms; not GPU frame timing",
+      "light": "main-thread putImageData calls on the lighting canvas",
+      "flags": "flag request starts within the specified observation window",
+      "heaps": "Main-page V8 used bytes after explicit CDP garbage collection; other workers, GPU and native allocations excluded"
+    },
+    "soak": "China, Canada, USA, Brazil, Australia, India, Russia, Japan, France, Mexico, Indonesia, Argentina, repeated three times. Each selection opens admin data and closes the panel. Sampled after selections 12, 24 and 36; one session per version.",
+    "live": "One separate network-enabled run per version. Additional optimized verification holds real satellite requests until local map readiness, then releases them."
+  },
+  "before": {
+    "suite": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "init": {
+            "ready": 1144.7999999988824,
+            "fcp": 564,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1590659,
+            "long": [
+              [
+                271.19999999925494,
+                407
+              ],
+              [
+                691.6999999992549,
+                117
+              ]
+            ],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/cities.geojson",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 963,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 87,
+            "taskMs": 939,
+            "scriptMs": 750
+          },
+          "drag": {
+            "n": 349,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 29,
+            "taskMs": 173,
+            "scriptMs": 106
+          },
+          "zoom": {
+            "n": 183,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 16,
+            "taskMs": 106,
+            "scriptMs": 76
+          },
+          "flags": 235,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs"
+          ],
+          "errors": []
+        },
+        {
+          "init": {
+            "ready": 601.1999999992549,
+            "fcp": 80,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1590659,
+            "long": [
+              [
+                196,
+                54
+              ]
+            ],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/cities.geojson",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 962,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 87,
+            "taskMs": 1106,
+            "scriptMs": 896
+          },
+          "drag": {
+            "n": 345,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 29,
+            "taskMs": 179,
+            "scriptMs": 114
+          },
+          "zoom": {
+            "n": 182,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 16,
+            "taskMs": 110,
+            "scriptMs": 80
+          },
+          "flags": 235,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs"
+          ],
+          "errors": []
+        },
+        {
+          "init": {
+            "ready": 596.2000000011176,
+            "fcp": 80,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1590659,
+            "long": [
+              [
+                192,
+                55
+              ]
+            ],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/cities.geojson",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 962,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 87,
+            "taskMs": 1110,
+            "scriptMs": 897
+          },
+          "drag": {
+            "n": 346,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 29,
+            "taskMs": 190,
+            "scriptMs": 121
+          },
+          "zoom": {
+            "n": 183,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 16,
+            "taskMs": 101,
+            "scriptMs": 73
+          },
+          "flags": 235,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs"
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "live": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "init": {
+            "ready": 2632.89999999851,
+            "fcp": 1056,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1590659,
+            "long": [
+              [
+                215.59999999962747,
+                97
+              ],
+              [
+                331.69999999925494,
+                805
+              ],
+              [
+                1479.199999999255,
+                54
+              ]
+            ],
+            "notice": null
+          },
+          "imageryRequests": 13,
+          "errors": []
+        }
+      ]
+    },
+    "soak": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "heaps": [
+            22289532,
+            22536552,
+            22661272
+          ],
+          "errors": [],
+          "sameCanvas": true
+        }
+      ]
+    }
+  },
+  "after": {
+    "suite": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "init": {
+            "ready": 1261.0999999999767,
+            "fcp": 708,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1578388,
+            "long": [
+              [
+                236.29999999993015,
+                231
+              ],
+              [
+                481.69999999995343,
+                464
+              ]
+            ],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 963,
+            "p95": 4.300000000000182,
+            "over33": 1,
+            "light": 0,
+            "taskMs": 930,
+            "scriptMs": 619
+          },
+          "drag": {
+            "n": 332,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 120,
+            "scriptMs": 54
+          },
+          "zoom": {
+            "n": 185,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 75,
+            "scriptMs": 49
+          },
+          "flags": 25,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/_next/static/chunks/turbopack-worker-1hrsqshz0gfey.js",
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs"
+          ],
+          "errors": []
+        },
+        {
+          "init": {
+            "ready": 567,
+            "fcp": 76,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1578388,
+            "long": [
+              [
+                180.79999999993015,
+                56
+              ]
+            ],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 960,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 760,
+            "scriptMs": 565
+          },
+          "drag": {
+            "n": 330,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 101,
+            "scriptMs": 46
+          },
+          "zoom": {
+            "n": 177,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 84,
+            "scriptMs": 54
+          },
+          "flags": 25,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/_next/static/chunks/turbopack-worker-1hrsqshz0gfey.js"
+          ],
+          "errors": []
+        },
+        {
+          "init": {
+            "ready": 440.5999999999767,
+            "fcp": 56,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1578388,
+            "long": [],
+            "notice": "Satellite imagery unavailable; switched to vector atlas."
+          },
+          "firstRequests": [
+            "/data/countries-index.json",
+            "/data/countries-50m.geojson"
+          ],
+          "spin": {
+            "n": 961,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 813,
+            "scriptMs": 603
+          },
+          "drag": {
+            "n": 332,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 99,
+            "scriptMs": 45
+          },
+          "zoom": {
+            "n": 183,
+            "p95": 4.300000000000182,
+            "over33": 0,
+            "light": 0,
+            "taskMs": 74,
+            "scriptMs": 46
+          },
+          "flags": 25,
+          "searches": [
+            "北京中国城市",
+            "北京市中国省 / 州"
+          ],
+          "sameCanvas": true,
+          "workers": [
+            "/maplibre-worker.mjs",
+            "/maplibre-worker.mjs",
+            "/_next/static/chunks/turbopack-worker-1hrsqshz0gfey.js"
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "live": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "init": {
+            "ready": 1241.5999999999767,
+            "fcp": 700,
+            "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "js": 1578388,
+            "long": [
+              [
+                172.59999999997672,
+                296
+              ],
+              [
+                483.0999999999767,
+                453
+              ],
+              [
+                1182.2999999999302,
+                51
+              ]
+            ],
+            "notice": null
+          },
+          "imageryRequests": 13,
+          "errors": []
+        }
+      ]
+    },
+    "soak": {
+      "edge": "158.0.4370.33",
+      "runs": [
+        {
+          "heaps": [
+            16705776,
+            16712672,
+            16875568
+          ],
+          "errors": [],
+          "sameCanvas": true
+        }
+      ]
+    },
+    "interactionVerification": {
+      "mapPicked": "Chad",
+      "restored": true,
+      "cacheHeaders": {
+        "/data/countries-50m.geojson": "public, max-age=3600",
+        "/flags/cn.svg": "public, max-age=3600"
+      },
+      "readyBeforeTiles": {
+        "tiles": 0,
+        "cities": 0
+      },
+      "spin": {
+        "count": 58,
+        "painted": 58,
+        "angleChange": [
+          0.1666,
+          -0.0322,
+          0.0884
+        ]
+      },
+      "interrupted": "false",
+      "tilesOk": 32,
+      "errors": [],
+      "boundaries": [
+        [
+          "CHN.geojson",
+          200
+        ],
+        [
+          "TCD.geojson",
+          200
+        ],
+        [
+          "TCD.geojson",
+          200
+        ]
+      ],
+      "cities": [
+        200
+      ],
+      "same": true
+    }
+  },
+  "search": {
+    "runtime": "Node 26.13.1",
+    "checks": 1240,
+    "queries": 310,
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "indexStates": [
+      "loaded",
+      "not loaded"
+    ],
+    "differences": 0,
+    "microbenchmark": "12 queries per batch, 5 warm-up batches, 20 alternating timed batches; median batch mean in ms/query",
+    "beforeMs": 2.59,
+    "afterMs": 0.84,
+    "oneTimeIndexPreparationMs": 9.1
+  }
+}

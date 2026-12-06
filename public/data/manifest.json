@@ -1,0 +1,96 @@
+{
+  "version": "0.1.0-data.2",
+  "generatedAt": "2026-11-29T00:16:56.279Z",
+  "sources": [
+    {
+      "id": "natural-earth-admin0-chn",
+      "name": "Natural Earth 1:10M Admin-0 Countries (China POV)",
+      "license": "Public Domain",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+      "notes": "Country/territory polygons with tiered Douglas-Peucker simplification and China POV sovereignty merge (TWN/HKG/MAC into CHN)."
+    },
+    {
+      "id": "natural-earth-places",
+      "name": "Natural Earth 1:10M Populated Places",
+      "license": "Public Domain",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+      "notes": "Global capitals, major cities, and Admin-1 assigned populated places."
+    },
+    {
+      "id": "geoboundaries-gbopen-adm1",
+      "name": "geoBoundaries gbOpen ADM1",
+      "license": "CC BY 4.0",
+      "url": "https://www.geoboundaries.org/",
+      "notes": "High-precision global Admin-1 boundaries (WGS84), topology-preserving Visvalingam simplification via mapshaper."
+    },
+    {
+      "id": "datav-geoatlas-china",
+      "name": "阿里云 DataV.GeoAtlas 中国省级行政区划边界",
+      "license": "Public GeoAtlas Reference",
+      "url": "https://datav.aliyun.com/portal/school/atlas/area_selector",
+      "notes": "34 provincial-level divisions of China, transformed from GCJ-02 to WGS84 via gcoord and unified to 0.0001° precision via mapshaper."
+    },
+    {
+      "id": "natural-earth-admin1-fallback",
+      "name": "Natural Earth 1:10M Admin-1 States & Provinces (Fallback & Metadata)",
+      "license": "Public Domain",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+      "notes": "Used for bilingual metadata enrichment and automatic fallback where geoBoundaries gbOpen ADM1 is unavailable."
+    },
+    {
+      "id": "flag-icons",
+      "name": "flag-icons 7.x",
+      "license": "MIT",
+      "url": "https://github.com/lipis/flag-icons",
+      "notes": "4:3 SVG country & territory flags."
+    }
+  ],
+  "counts": {
+    "countries": 244,
+    "countriesWithCapital": 193,
+    "admin1Shards": 241,
+    "admin1Divisions": 3554,
+    "admin1Places": 7276,
+    "upstreamPlaces": 7342,
+    "globalCities": 1137,
+    "flagsReferenced": 240,
+    "flagsUniqueReferenced": 235,
+    "flagsDirectoryFiles": 238,
+    "geoBoundariesReplaced": 186,
+    "geoBoundariesFallback": 57
+  },
+  "files": {
+    "countries-index.json": {
+      "sizeBytes": 185535,
+      "sha256": "7ac0e20b14f01e7a4813eb2191416806424615568e0badc86d248bd777b7c3dd"
+    },
+    "countries-50m.geojson": {
+      "sizeBytes": 1063545,
+      "sha256": "63e6ede248d61a388f9f16b331a3087bb10cb0137d656b53be8d0fb667c41a23"
+    },
+    "cities.geojson": {
+      "sizeBytes": 222459,
+      "sha256": "2132991096e0efae7ed857bbeb53e51de310cc73405d30ec1ab1f3cef717176a"
+    },
+    "search-index.json": {
+      "sizeBytes": 658534,
+      "sha256": "1da8df8859c1d2c3fcd5d8418d24452f465c75ee57506e06f673e9e5edad73c7"
+    },
+    "admin1/_manifest.json": {
+      "sizeBytes": 2065,
+      "sha256": "a19e6c619963d7ceda785fa5631f39df3d6b801d1394ef99e572f2889afc9bc0"
+    },
+    "admin1/_build-audit.json": {
+      "sizeBytes": 41576,
+      "sha256": "714ee086c8cf0bb52af9156488c8d614ee4abc5fcf2b0b83527166933a5bf4f9"
+    },
+    "admin1/CHN.json": {
+      "sizeBytes": 67182,
+      "sha256": "55f3ae755cf309984e6972fcbe0fa95a890f6a67a73011f015dfce3600c57536"
+    },
+    "admin1/CHN.geojson": {
+      "sizeBytes": 459781,
+      "sha256": "5dac2e26860a2beda1103476de6810dcd4263771de94e491435e07269d7ef374"
+    }
+  }
+}

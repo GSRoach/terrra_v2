@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-11-29T02:11:31.746Z",
+  "staticRoot": "out/",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "compareTileSize": true,
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "name": "cold_start_ready",
+      "passed": true,
+      "durationMs": 2149,
+      "details": {
+        "readyMs": 1572,
+        "workerStatuses": [
+          200,
+          200
+        ],
+        "lightingCheck": {
+          "hasCanvas": true,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "name": "imagery_fallback_503",
+      "passed": true,
+      "durationMs": 973,
+      "details": {
+        "esriRequests": 18,
+        "noticeText": "External imagery unavailable; switched to local vector atlas.",
+        "clickedCountryId": "LBY"
+      }
+    },
+    {
+      "name": "search_and_admin_consistency",
+      "passed": true,
+      "durationMs": 1859,
+      "details": {
+        "itemsCount": 2,
+        "loadedAdminUrls": [
+          {
+            "url": "/data/admin1/CHN.json",
+            "status": 200
+          },
+          {
+            "url": "/data/admin1/CHN.geojson",
+            "status": 200
+          }
+        ],
+        "syncedUrl": "?country=CHN&admin1=CN-BJ"
+      }
+    },
+    {
+      "name": "admin_shard_failure_and_retry",
+      "passed": true,
+      "durationMs": 1301,
+      "details": {
+        "errorText": "Failed to load administrative divisions.HTTP 500 loading /data/admin1/CHN.jsonRetry",
+        "recoveredDivisions": 34
+      }
+    },
+    {
+      "name": "transboundary_place_and_url_restore",
+      "passed": true,
+      "durationMs": 1849,
+      "details": {
+        "chnHasEverest": true,
+        "nplHasEverest": true
+      }
+    },
+    {
+      "name": "local_first_user_notes_crud",
+      "passed": true,
+      "durationMs": 2287,
+      "details": {
+        "created": true,
+        "persistedAfterReload": true,
+        "edited": true,
+        "deleted": true
+      }
+    },
+    {
+      "name": "esri_tilesize_compare",
+      "passed": true,
+      "durationMs": 17200,
+      "details": {
+        "matrix": [
+          {
+            "z": 5,
+            "tileSize": 256,
+            "requestCount": 27,
+            "completedCount": 27,
+            "totalBytes": 399755
+          },
+          {
+            "z": 5,
+            "tileSize": 512,
+            "requestCount": 8,
+            "completedCount": 8,
+            "totalBytes": 142798
+          },
+          {
+            "z": 12,
+            "tileSize": 256,
+            "requestCount": 24,
+            "completedCount": 24,
+            "totalBytes": 567108
+          },
+          {
+            "z": 12,
+            "tileSize": 512,
+            "requestCount": 6,
+            "completedCount": 6,
+            "totalBytes": 134804
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1654 @@
+{
+  "generatedAt": "2026-11-29T00:16:55.996Z",
+  "places": {
+    "upstreamTotal": 7342,
+    "assignedTotal": 7276,
+    "byAssignMethod": {
+      "geometry": 7146,
+      "admin_name": 97,
+      "nearest_center": 32,
+      "manual": 1
+    },
+    "unmappedCountryCount": 4,
+    "unmappedCountryCodes": [
+      "CYN",
+      "KOS",
+      "SJM",
+      "SOL"
+    ],
+    "unmappedCountryPlaces": 13,
+    "unassignedDivisionPlaces": 47,
+    "dedupedSameNameCount": 6,
+    "dedupedSameName": [
+      {
+        "countryId": "TUN",
+        "divisionId": "TN-42",
+        "nameEn": "Kasserine",
+        "sourceId": "1159133873"
+      },
+      {
+        "countryId": "TUR",
+        "divisionId": "TR-54",
+        "nameEn": "Adapazarı",
+        "sourceId": "1159146375"
+      },
+      {
+        "countryId": "IDN",
+        "divisionId": "ID-BA",
+        "nameEn": "Denpasar",
+        "sourceId": "1159146905"
+      },
+      {
+        "countryId": "CHN",
+        "divisionId": "CN-HB",
+        "nameEn": "Jingmen City",
+        "sourceId": "1159146993"
+      },
+      {
+        "countryId": "KAZ",
+        "divisionId": "KZ-MAN",
+        "nameEn": "Aktau",
+        "sourceId": "1159148679"
+      },
+      {
+        "countryId": "IDN",
+        "divisionId": "ID-LA",
+        "nameEn": "Bandar Lampung",
+        "sourceId": "1159149817"
+      }
+    ],
+    "nonGeometryAssignmentsCount": 130,
+    "nonGeometryAssignments": [
+      {
+        "countryId": "URY",
+        "divisionId": "UY-CO",
+        "nameEn": "Colonia del Sacramento",
+        "sourceId": "1159112629",
+        "assignMethod": "admin_name",
+        "adm1Name": "Colonia"
+      },
+      {
+        "countryId": "ZAF",
+        "divisionId": "EC",
+        "nameEn": "Qacha's Nek",
+        "sourceId": "1159116505",
+        "assignMethod": "admin_name",
+        "adm1Name": "Eastern Cape"
+      },
+      {
+        "countryId": "LKA",
+        "divisionId": "LK-6",
+        "nameEn": "Puttalam",
+        "sourceId": "1159116619",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Puttalam"
+      },
+      {
+        "countryId": "GAB",
+        "divisionId": "GA-9",
+        "nameEn": "Ebebiyín",
+        "sourceId": "1159119035",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Wouleu-Ntem"
+      },
+      {
+        "countryId": "ISL",
+        "divisionId": "IS-3",
+        "nameEn": "Borgarnes",
+        "sourceId": "1159122109",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Vesturland"
+      },
+      {
+        "countryId": "PAN",
+        "divisionId": "PA-KY",
+        "nameEn": "El Porvenir",
+        "sourceId": "1159122289",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Kuna Yala"
+      },
+      {
+        "countryId": "URY",
+        "divisionId": "UY-RO",
+        "nameEn": "La Paloma",
+        "sourceId": "1159123099",
+        "assignMethod": "admin_name",
+        "adm1Name": "Rocha"
+      },
+      {
+        "countryId": "SYR",
+        "divisionId": "SYR-LA",
+        "nameEn": "Latakia",
+        "sourceId": "1159126139",
+        "assignMethod": "admin_name",
+        "adm1Name": "Lattakia (Al Ladhiqiyah)"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Whittier",
+        "sourceId": "1159126539",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "PAN",
+        "divisionId": "PA-5",
+        "nameEn": "Jaqué",
+        "sourceId": "1159128439",
+        "assignMethod": "admin_name",
+        "adm1Name": "Darién"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-SAK",
+        "nameEn": "Uglegorsk",
+        "sourceId": "1159129093",
+        "assignMethod": "admin_name",
+        "adm1Name": "Sakhalin"
+      },
+      {
+        "countryId": "MKD",
+        "divisionId": "MK-48",
+        "nameEn": "Tetovo",
+        "sourceId": "1159129473",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Tetovo"
+      },
+      {
+        "countryId": "LBN",
+        "divisionId": "LB-JA",
+        "nameEn": "Sidon",
+        "sourceId": "1159129477",
+        "assignMethod": "nearest_center",
+        "adm1Name": "South Lebanon"
+      },
+      {
+        "countryId": "CHN",
+        "divisionId": "CN-HE",
+        "nameEn": "Zhuozhou",
+        "sourceId": "1159129785",
+        "assignMethod": "manual",
+        "adm1Name": "Beijing"
+      },
+      {
+        "countryId": "ECU",
+        "divisionId": "EC-E",
+        "nameEn": "Muisne",
+        "sourceId": "1159129879",
+        "assignMethod": "admin_name",
+        "adm1Name": "Esmeraldas"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-RS",
+        "nameEn": "Quaraí",
+        "sourceId": "1159131059",
+        "assignMethod": "admin_name",
+        "adm1Name": "Rio Grande do Sul"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-SC",
+        "nameEn": "Laguna",
+        "sourceId": "1159131201",
+        "assignMethod": "admin_name",
+        "adm1Name": "Santa Catarina"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-CE",
+        "nameEn": "Camocim",
+        "sourceId": "1159131219",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ceará"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Deer Lake",
+        "sourceId": "1159131599",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "La Scie",
+        "sourceId": "1159131603",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-C",
+        "nameEn": "Punta Alta",
+        "sourceId": "1159131757",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ciudad de Buenos Aires"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-A",
+        "nameEn": "Yacuíba",
+        "sourceId": "1159131899",
+        "assignMethod": "admin_name",
+        "adm1Name": "Salta"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-P",
+        "nameEn": "Doctor Pedro P. Peña",
+        "sourceId": "1159131943",
+        "assignMethod": "admin_name",
+        "adm1Name": "Formosa"
+      },
+      {
+        "countryId": "BLZ",
+        "divisionId": "BZ-SC",
+        "nameEn": "Dangriga",
+        "sourceId": "1159132137",
+        "assignMethod": "admin_name",
+        "adm1Name": "Stann Creek"
+      },
+      {
+        "countryId": "IND",
+        "divisionId": "IN-DD",
+        "nameEn": "Diu",
+        "sourceId": "1159132337",
+        "assignMethod": "admin_name",
+        "adm1Name": "Dadra and Nagar Haveli"
+      },
+      {
+        "countryId": "OMN",
+        "divisionId": "OMN",
+        "nameEn": "Hilf",
+        "sourceId": "1159132343",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ash Sharqiyah"
+      },
+      {
+        "countryId": "VEN",
+        "divisionId": "VE-B",
+        "nameEn": "Barcelona",
+        "sourceId": "1159133659",
+        "assignMethod": "admin_name",
+        "adm1Name": "Anzoátegui"
+      },
+      {
+        "countryId": "SYR",
+        "divisionId": "SYR-TA",
+        "nameEn": "Tartus",
+        "sourceId": "1159133891",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Tartus"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Shishmaref",
+        "sourceId": "1159133965",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Atka",
+        "sourceId": "1159133975",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Nikolski",
+        "sourceId": "1159133979",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "SWE",
+        "divisionId": "SE-H",
+        "nameEn": "Kalmar",
+        "sourceId": "1159134103",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kalmar"
+      },
+      {
+        "countryId": "VNM",
+        "divisionId": "VN-47",
+        "nameEn": "Rạch Giá",
+        "sourceId": "1159134657",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kiên Giang"
+      },
+      {
+        "countryId": "GBR",
+        "divisionId": "GB-ENG",
+        "nameEn": "Blackpool",
+        "sourceId": "1159135107",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Lancashire"
+      },
+      {
+        "countryId": "TZA",
+        "divisionId": "TZ-18",
+        "nameEn": "Nyahanga",
+        "sourceId": "1159135511",
+        "assignMethod": "admin_name",
+        "adm1Name": "Mwanza"
+      },
+      {
+        "countryId": "TZA",
+        "divisionId": "TZ-08",
+        "nameEn": "Kigoma",
+        "sourceId": "1159135571",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kigoma"
+      },
+      {
+        "countryId": "TZA",
+        "divisionId": "TZ-21",
+        "nameEn": "Mbamba Bay",
+        "sourceId": "1159135647",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ruvuma"
+      },
+      {
+        "countryId": "TZA",
+        "divisionId": "TZ-13",
+        "nameEn": "Musoma",
+        "sourceId": "1159135691",
+        "assignMethod": "admin_name",
+        "adm1Name": "Mara"
+      },
+      {
+        "countryId": "PER",
+        "divisionId": "PE-LOR",
+        "nameEn": "New Rocafuerte",
+        "sourceId": "1159135991",
+        "assignMethod": "admin_name",
+        "adm1Name": "Loreto"
+      },
+      {
+        "countryId": "PRT",
+        "divisionId": "PT-20",
+        "nameEn": "Angra do Heroísmo",
+        "sourceId": "1159136123",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Azores"
+      },
+      {
+        "countryId": "MYS",
+        "divisionId": "MY-11",
+        "nameEn": "Chukai",
+        "sourceId": "1159136547",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Trengganu"
+      },
+      {
+        "countryId": "MOZ",
+        "divisionId": "MZ-T",
+        "nameEn": "Luangwa",
+        "sourceId": "1159136625",
+        "assignMethod": "admin_name",
+        "adm1Name": "Tete"
+      },
+      {
+        "countryId": "PNG",
+        "divisionId": "PG-NSB",
+        "nameEn": "Sohano",
+        "sourceId": "1159136833",
+        "assignMethod": "nearest_center",
+        "adm1Name": "North Solomons"
+      },
+      {
+        "countryId": "SOM",
+        "divisionId": "SO-GE",
+        "nameEn": "Mandera",
+        "sourceId": "1159137085",
+        "assignMethod": "admin_name",
+        "adm1Name": "Gedo"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KDA",
+        "nameEn": "Gelendzhik",
+        "sourceId": "1159137379",
+        "assignMethod": "admin_name",
+        "adm1Name": "Krasnodar"
+      },
+      {
+        "countryId": "SOM",
+        "divisionId": "SO-BR",
+        "nameEn": "Aluula",
+        "sourceId": "1159137895",
+        "assignMethod": "admin_name",
+        "adm1Name": "Bari"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-SAK",
+        "nameEn": "Severo-Kurilsk",
+        "sourceId": "1159138227",
+        "assignMethod": "admin_name",
+        "adm1Name": "Sakhalin"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-SAK",
+        "nameEn": "Makarov",
+        "sourceId": "1159138241",
+        "assignMethod": "admin_name",
+        "adm1Name": "Sakhalin"
+      },
+      {
+        "countryId": "MEX",
+        "divisionId": "MX-OAX",
+        "nameEn": "Salina Cruz",
+        "sourceId": "1159138499",
+        "assignMethod": "admin_name",
+        "adm1Name": "Oaxaca"
+      },
+      {
+        "countryId": "MEX",
+        "divisionId": "MX-VER",
+        "nameEn": "Coatzacoalcos",
+        "sourceId": "1159138589",
+        "assignMethod": "admin_name",
+        "adm1Name": "Veracruz"
+      },
+      {
+        "countryId": "MEX",
+        "divisionId": "MX-ROO",
+        "nameEn": "Isla Mujeres",
+        "sourceId": "1159138621",
+        "assignMethod": "admin_name",
+        "adm1Name": "Quintana Roo"
+      },
+      {
+        "countryId": "MKD",
+        "divisionId": "MK-48",
+        "nameEn": "Bitola",
+        "sourceId": "1159138957",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Bitola"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KAM",
+        "nameEn": "Ilpyrskoye",
+        "sourceId": "1159139301",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kamchatka"
+      },
+      {
+        "countryId": "IDN",
+        "divisionId": "ID-PA",
+        "nameEn": "Biak",
+        "sourceId": "1159139377",
+        "assignMethod": "admin_name",
+        "adm1Name": "Papua"
+      },
+      {
+        "countryId": "IDN",
+        "divisionId": "ID-AC",
+        "nameEn": "Langsa",
+        "sourceId": "1159139607",
+        "assignMethod": "admin_name",
+        "adm1Name": "Aceh"
+      },
+      {
+        "countryId": "COL",
+        "divisionId": "ADM1",
+        "nameEn": "Turbo",
+        "sourceId": "1159139985",
+        "assignMethod": "admin_name",
+        "adm1Name": "Antioquia"
+      },
+      {
+        "countryId": "CRI",
+        "divisionId": "CR-P",
+        "nameEn": "Puntarenas",
+        "sourceId": "1159140041",
+        "assignMethod": "admin_name",
+        "adm1Name": "Puntarenas"
+      },
+      {
+        "countryId": "ECU",
+        "divisionId": "EC-E",
+        "nameEn": "Valdez",
+        "sourceId": "1159140063",
+        "assignMethod": "admin_name",
+        "adm1Name": "Esmeraldas"
+      },
+      {
+        "countryId": "IDN",
+        "divisionId": "ID-RI",
+        "nameEn": "Telukbutun",
+        "sourceId": "1159140725",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kepulauan Riau"
+      },
+      {
+        "countryId": "COG",
+        "divisionId": "CG-13",
+        "nameEn": "Moloundou",
+        "sourceId": "1159142173",
+        "assignMethod": "admin_name",
+        "adm1Name": "Sangha"
+      },
+      {
+        "countryId": "GRC",
+        "divisionId": "GR-EM",
+        "nameEn": "Corfu",
+        "sourceId": "1159142179",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Ionioi Nisoi"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-PA",
+        "nameEn": "Salinópolis",
+        "sourceId": "1159143249",
+        "assignMethod": "admin_name",
+        "adm1Name": "Pará"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-SC",
+        "nameEn": "Imbituba",
+        "sourceId": "1159143477",
+        "assignMethod": "admin_name",
+        "adm1Name": "Santa Catarina"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-CE",
+        "nameEn": "Paracuru",
+        "sourceId": "1159143499",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ceará"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-CE",
+        "nameEn": "Acaraú",
+        "sourceId": "1159143503",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ceará"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Stephenville",
+        "sourceId": "1159143955",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Argentia",
+        "sourceId": "1159143961",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Channel-Port aux Basques",
+        "sourceId": "1159143969",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Buchans",
+        "sourceId": "1159143973",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Trout River",
+        "sourceId": "1159143979",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-E",
+        "nameEn": "Concordia",
+        "sourceId": "1159144357",
+        "assignMethod": "admin_name",
+        "adm1Name": "Entre Ríos"
+      },
+      {
+        "countryId": "AZE",
+        "divisionId": "AZ-NX",
+        "nameEn": "Kapan",
+        "sourceId": "1159144595",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Z?ngilan"
+      },
+      {
+        "countryId": "BOL",
+        "divisionId": "BO-L",
+        "nameEn": "Puerto Heath",
+        "sourceId": "1159144797",
+        "assignMethod": "admin_name",
+        "adm1Name": "La Paz"
+      },
+      {
+        "countryId": "PLW",
+        "divisionId": "PW-004",
+        "nameEn": "Koror",
+        "sourceId": "1159146053",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "DOM",
+        "divisionId": "DO-12",
+        "nameEn": "La Romana",
+        "sourceId": "1159146069",
+        "assignMethod": "admin_name",
+        "adm1Name": "La Romana"
+      },
+      {
+        "countryId": "CPV",
+        "divisionId": "CV-SV",
+        "nameEn": "Mindelo",
+        "sourceId": "1159146071",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Trepassey",
+        "sourceId": "1159146073",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "GIB",
+        "divisionId": "GI-X01~",
+        "nameEn": "Gibraltar",
+        "sourceId": "1159146301",
+        "assignMethod": "admin_name",
+        "adm1Name": "Gibraltar"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Gambell",
+        "sourceId": "1159146303",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "ISL",
+        "divisionId": "IS-7",
+        "nameEn": "Höfn",
+        "sourceId": "1159146353",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Sveitarfélagið Hornafjörður"
+      },
+      {
+        "countryId": "LKA",
+        "divisionId": "LK-3",
+        "nameEn": "Galle",
+        "sourceId": "1159146379",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Galle"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KHA",
+        "nameEn": "De-Kastri",
+        "sourceId": "1159146755",
+        "assignMethod": "admin_name",
+        "adm1Name": "Khabarovsk"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KHA",
+        "nameEn": "Ayan",
+        "sourceId": "1159146761",
+        "assignMethod": "admin_name",
+        "adm1Name": "Khabarovsk"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KAM",
+        "nameEn": "Oktyabrsky",
+        "sourceId": "1159146863",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kamchatka"
+      },
+      {
+        "countryId": "GRL",
+        "divisionId": "GL-SM",
+        "nameEn": "Kulusuk",
+        "sourceId": "1159147241",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kommuneqarfik Sermersooq"
+      },
+      {
+        "countryId": "GRL",
+        "divisionId": "GL-KU",
+        "nameEn": "Timmiarmiut",
+        "sourceId": "1159147247",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kommune Kujalleq"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-ME",
+        "nameEn": "Portland",
+        "sourceId": "1159147481",
+        "assignMethod": "admin_name",
+        "adm1Name": "Maine"
+      },
+      {
+        "countryId": "USA",
+        "divisionId": "US-AK",
+        "nameEn": "Unalaska",
+        "sourceId": "1159147495",
+        "assignMethod": "admin_name",
+        "adm1Name": "Alaska"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-RO",
+        "nameEn": "Guajará-Mirim",
+        "sourceId": "1159147589",
+        "assignMethod": "admin_name",
+        "adm1Name": "Rondônia"
+      },
+      {
+        "countryId": "GUY",
+        "divisionId": "GY-ES",
+        "nameEn": "New Amsterdam",
+        "sourceId": "1159147653",
+        "assignMethod": "admin_name",
+        "adm1Name": "Essequibo Islands-West Demerara"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Corner Brook",
+        "sourceId": "1159147669",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "PER",
+        "divisionId": "PE-MOQ",
+        "nameEn": "Ilo",
+        "sourceId": "1159147911",
+        "assignMethod": "admin_name",
+        "adm1Name": "Moquegua"
+      },
+      {
+        "countryId": "PER",
+        "divisionId": "PE-ICA",
+        "nameEn": "Pisco",
+        "sourceId": "1159147933",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ica"
+      },
+      {
+        "countryId": "ZAF",
+        "divisionId": "WC",
+        "nameEn": "Mossel Bay",
+        "sourceId": "1159148019",
+        "assignMethod": "admin_name",
+        "adm1Name": "Western Cape"
+      },
+      {
+        "countryId": "PNG",
+        "divisionId": "PG-ESW",
+        "nameEn": "Wewak",
+        "sourceId": "1159148053",
+        "assignMethod": "admin_name",
+        "adm1Name": "East Sepik"
+      },
+      {
+        "countryId": "OMN",
+        "divisionId": "OMN",
+        "nameEn": "Sur",
+        "sourceId": "1159148153",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ash Sharqiyah"
+      },
+      {
+        "countryId": "MRT",
+        "divisionId": "MR-TR",
+        "nameEn": "Saint-Louis",
+        "sourceId": "1159148209",
+        "assignMethod": "admin_name",
+        "adm1Name": "Trarza"
+      },
+      {
+        "countryId": "MDG",
+        "divisionId": "MG-D",
+        "nameEn": "Antalaha",
+        "sourceId": "1159148347",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Antsiranana"
+      },
+      {
+        "countryId": "MDG",
+        "divisionId": "MG-A",
+        "nameEn": "Toamasina",
+        "sourceId": "1159148359",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Toamasina"
+      },
+      {
+        "countryId": "GHA",
+        "divisionId": "GH-WN",
+        "nameEn": "Sekondi-Takoradi",
+        "sourceId": "1159148509",
+        "assignMethod": "admin_name",
+        "adm1Name": "Western"
+      },
+      {
+        "countryId": "GAB",
+        "divisionId": "GA-5",
+        "nameEn": "Mayumba",
+        "sourceId": "1159148533",
+        "assignMethod": "admin_name",
+        "adm1Name": "Nyanga"
+      },
+      {
+        "countryId": "LBY",
+        "divisionId": "LY-DR",
+        "nameEn": "Derna",
+        "sourceId": "1159148613",
+        "assignMethod": "admin_name",
+        "adm1Name": "Al Qubbah"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "Gander",
+        "sourceId": "1159148935",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-Z",
+        "nameEn": "Puerto San Julián",
+        "sourceId": "1159148947",
+        "assignMethod": "admin_name",
+        "adm1Name": "Santa Cruz"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-V",
+        "nameEn": "Ushuaia",
+        "sourceId": "1159148953",
+        "assignMethod": "admin_name",
+        "adm1Name": "Tierra del Fuego"
+      },
+      {
+        "countryId": "MHL",
+        "divisionId": "MH-MAJ",
+        "nameEn": "Majuro",
+        "sourceId": "1159149063",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "TUV",
+        "divisionId": "TV-FUN",
+        "nameEn": "Funafuti",
+        "sourceId": "1159149071",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "MCO",
+        "divisionId": "MCO",
+        "nameEn": "Monaco",
+        "sourceId": "1159149077",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "GRL",
+        "divisionId": "GL-SM",
+        "nameEn": "Tasiilaq",
+        "sourceId": "1159149081",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "COM",
+        "divisionId": "KM-G",
+        "nameEn": "Moroni",
+        "sourceId": "1159149083",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "SEN",
+        "divisionId": "SN-MT",
+        "nameEn": "Kaédi",
+        "sourceId": "1159149439",
+        "assignMethod": "admin_name",
+        "adm1Name": "Matam"
+      },
+      {
+        "countryId": "RUS",
+        "divisionId": "RU-KHA",
+        "nameEn": "Okhotsk",
+        "sourceId": "1159149651",
+        "assignMethod": "admin_name",
+        "adm1Name": "Khabarovsk"
+      },
+      {
+        "countryId": "MDG",
+        "divisionId": "MG-D",
+        "nameEn": "Antsiranana",
+        "sourceId": "1159149805",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Antsiranana"
+      },
+      {
+        "countryId": "COD",
+        "divisionId": "CD-HK",
+        "nameEn": "Kalemie",
+        "sourceId": "1159149983",
+        "assignMethod": "admin_name",
+        "adm1Name": "Katanga"
+      },
+      {
+        "countryId": "MKD",
+        "divisionId": "MK-48",
+        "nameEn": "Skopje",
+        "sourceId": "1159150073",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Centar"
+      },
+      {
+        "countryId": "ETH",
+        "divisionId": "ET-AM",
+        "nameEn": "Bahir Dar",
+        "sourceId": "1159150091",
+        "assignMethod": "admin_name",
+        "adm1Name": "Amhara"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-MA",
+        "nameEn": "São Luís",
+        "sourceId": "1159150183",
+        "assignMethod": "admin_name",
+        "adm1Name": "Maranhão"
+      },
+      {
+        "countryId": "ATG",
+        "divisionId": "AG-04",
+        "nameEn": "Saint John's",
+        "sourceId": "1159150457",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "IND",
+        "divisionId": "IN-KL",
+        "nameEn": "Kozhikode",
+        "sourceId": "1159150463",
+        "assignMethod": "admin_name",
+        "adm1Name": "Kerala"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-BC",
+        "nameEn": "Victoria",
+        "sourceId": "1159151039",
+        "assignMethod": "admin_name",
+        "adm1Name": "British Columbia"
+      },
+      {
+        "countryId": "CAN",
+        "divisionId": "CA-NL",
+        "nameEn": "St. John's",
+        "sourceId": "1159151071",
+        "assignMethod": "admin_name",
+        "adm1Name": "Newfoundland and Labrador"
+      },
+      {
+        "countryId": "BRN",
+        "divisionId": "BN-BM*",
+        "nameEn": "Bandar Seri Begawan",
+        "sourceId": "1159151083",
+        "assignMethod": "nearest_center",
+        "adm1Name": "Brunei and Muara"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-Z",
+        "nameEn": "Puerto Deseado",
+        "sourceId": "1159151087",
+        "assignMethod": "admin_name",
+        "adm1Name": "Santa Cruz"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-N",
+        "nameEn": "Posadas",
+        "sourceId": "1159151107",
+        "assignMethod": "admin_name",
+        "adm1Name": "Misiones"
+      },
+      {
+        "countryId": "WSM",
+        "divisionId": "WS-TU",
+        "nameEn": "Apia",
+        "sourceId": "1159151197",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "MDV",
+        "divisionId": "MV-MLE",
+        "nameEn": "Malé",
+        "sourceId": "1159151201",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "BHS",
+        "divisionId": "BS-SW",
+        "nameEn": "Nassau",
+        "sourceId": "1159151207",
+        "assignMethod": "nearest_center",
+        "adm1Name": null
+      },
+      {
+        "countryId": "ISR",
+        "divisionId": "IL-TA",
+        "nameEn": "Tel Aviv",
+        "sourceId": "1159151417",
+        "assignMethod": "admin_name",
+        "adm1Name": "Tel Aviv"
+      },
+      {
+        "countryId": "BRA",
+        "divisionId": "BR-CE",
+        "nameEn": "Fortaleza",
+        "sourceId": "1159151451",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ceará"
+      },
+      {
+        "countryId": "ARG",
+        "divisionId": "AR-C",
+        "nameEn": "Buenos Aires",
+        "sourceId": "1159151559",
+        "assignMethod": "admin_name",
+        "adm1Name": "Ciudad de Buenos Aires"
+      }
+    ]
+  },
+  "boundaries": {
+    "totalAdmin1Shards": 241,
+    "totalDivisions": 3554,
+    "geoBoundariesReplacedCount": 186,
+    "geoBoundariesReplacedCountries": [
+      "AFG",
+      "AGO",
+      "ALB",
+      "AND",
+      "ARE",
+      "ARG",
+      "ARM",
+      "ATG",
+      "AUT",
+      "AZE",
+      "BDI",
+      "BEL",
+      "BEN",
+      "BFA",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BHS",
+      "BIH",
+      "BLR",
+      "BLZ",
+      "BOL",
+      "BRA",
+      "BRB",
+      "BRN",
+      "BTN",
+      "BWA",
+      "CAF",
+      "CHE",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COL",
+      "COM",
+      "CPV",
+      "CRI",
+      "CUB",
+      "CYP",
+      "CZE",
+      "DEU",
+      "DJI",
+      "DMA",
+      "DNK",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ERI",
+      "ESP",
+      "EST",
+      "ETH",
+      "FIN",
+      "FJI",
+      "FSM",
+      "GAB",
+      "GBR",
+      "GEO",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "GRC",
+      "GRD",
+      "GRL",
+      "GTM",
+      "GUY",
+      "HND",
+      "HRV",
+      "HTI",
+      "HUN",
+      "IDN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "ISL",
+      "ISR",
+      "ITA",
+      "JAM",
+      "JOR",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KIR",
+      "KNA",
+      "KOR",
+      "KWT",
+      "LAO",
+      "LBN",
+      "LBR",
+      "LBY",
+      "LCA",
+      "LIE",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LUX",
+      "LVA",
+      "MAR",
+      "MCO",
+      "MDA",
+      "MDG",
+      "MDV",
+      "MEX",
+      "MHL",
+      "MKD",
+      "MLI",
+      "MLT",
+      "MMR",
+      "MNE",
+      "MNG",
+      "MOZ",
+      "MRT",
+      "MUS",
+      "MWI",
+      "MYS",
+      "NAM",
+      "NER",
+      "NGA",
+      "NIC",
+      "NIU",
+      "NLD",
+      "NPL",
+      "NRU",
+      "OMN",
+      "PAK",
+      "PAN",
+      "PER",
+      "PLW",
+      "PNG",
+      "POL",
+      "PRK",
+      "PRT",
+      "PRY",
+      "PSX",
+      "QAT",
+      "ROU",
+      "RUS",
+      "RWA",
+      "SAU",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SGP",
+      "SLB",
+      "SLE",
+      "SLV",
+      "SMR",
+      "SOM",
+      "SRB",
+      "STP",
+      "SUR",
+      "SVK",
+      "SVN",
+      "SWE",
+      "SWZ",
+      "SYC",
+      "SYR",
+      "TCD",
+      "TGO",
+      "THA",
+      "TJK",
+      "TKM",
+      "TLS",
+      "TON",
+      "TTO",
+      "TUN",
+      "TUR",
+      "TUV",
+      "TZA",
+      "UGA",
+      "UKR",
+      "URY",
+      "USA",
+      "UZB",
+      "VCT",
+      "VEN",
+      "VNM",
+      "VUT",
+      "WSM",
+      "YEM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "geoBoundariesFallbackCount": 57,
+    "geoBoundariesFallbackCountries": [
+      {
+        "countryId": "WSB",
+        "nameEn": "Akrotiri Sovereign Base Area",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ALD",
+        "nameEn": "Åland",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ASM",
+        "nameEn": "American Samoa",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "AIA",
+        "nameEn": "Anguilla",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ATA",
+        "nameEn": "Antarctica",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ABW",
+        "nameEn": "Aruba",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ATC",
+        "nameEn": "Ashmore and Cartier Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "AUS",
+        "nameEn": "Australia",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "IOA",
+        "nameEn": "Australian Indian Ocean Territories",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "BMU",
+        "nameEn": "Bermuda",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "BRT",
+        "nameEn": "Bir Tawil",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": false
+      },
+      {
+        "countryId": "BRI",
+        "nameEn": "Brazilian Island",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": false
+      },
+      {
+        "countryId": "IOT",
+        "nameEn": "British Indian Ocean Territory",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "VGB",
+        "nameEn": "British Virgin Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CAN",
+        "nameEn": "Canada",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CYM",
+        "nameEn": "Cayman Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CHL",
+        "nameEn": "Chile",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CLP",
+        "nameEn": "Clipperton Island",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "COK",
+        "nameEn": "Cook Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CSI",
+        "nameEn": "Coral Sea Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "CUW",
+        "nameEn": "Curaçao",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ESB",
+        "nameEn": "Dhekelia Cantonment",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "FLK",
+        "nameEn": "Falkland Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "FRO",
+        "nameEn": "Faroe Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "FRA",
+        "nameEn": "France",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "PYF",
+        "nameEn": "French Polynesia",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "ATF",
+        "nameEn": "French Southern and Antarctic Lands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "GIB",
+        "nameEn": "Gibraltar",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "GUM",
+        "nameEn": "Guam",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "GGY",
+        "nameEn": "Guernsey",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "HMD",
+        "nameEn": "Heard Island and McDonald Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "IRL",
+        "nameEn": "Ireland",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "IMN",
+        "nameEn": "Isle of Man",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "JPN",
+        "nameEn": "Japan",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "JEY",
+        "nameEn": "Jersey",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "MSR",
+        "nameEn": "Montserrat",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "NCL",
+        "nameEn": "New Caledonia",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "NZL",
+        "nameEn": "New Zealand",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "NFK",
+        "nameEn": "Norfolk Island",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "MNP",
+        "nameEn": "Northern Mariana Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "NOR",
+        "nameEn": "Norway",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "PHL",
+        "nameEn": "Philippines",
+        "reason": "fallback_download_failed",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "PCN",
+        "nameEn": "Pitcairn Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "PRI",
+        "nameEn": "Puerto Rico",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "BLM",
+        "nameEn": "Saint Barthélemy",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "SHN",
+        "nameEn": "Saint Helena",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "MAF",
+        "nameEn": "Saint Martin",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "SPM",
+        "nameEn": "Saint Pierre and Miquelon",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "SCR",
+        "nameEn": "Scarborough Shoal",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": false
+      },
+      {
+        "countryId": "SXM",
+        "nameEn": "Sint Maarten",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "SGS",
+        "nameEn": "South Georgia and the South Sandwich Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "TCA",
+        "nameEn": "Turks and Caicos Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "UMI",
+        "nameEn": "United States Minor Outlying Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "VIR",
+        "nameEn": "United States Virgin Islands",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "VAT",
+        "nameEn": "Vatican City",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "WLF",
+        "nameEn": "Wallis and Futuna",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      },
+      {
+        "countryId": "SAH",
+        "nameEn": "Western Sahara",
+        "reason": "fallback_missing_in_gb",
+        "hasNaturalEarthFallback": true
+      }
+    ],
+    "chinaDatumTransform": {
+      "source": "Alibaba DataV.GeoAtlas",
+      "from": "GCJ-02",
+      "to": "WGS84",
+      "divisionsCount": 34,
+      "beijingCenterShiftMeters": 554.9
+    },
+    "geoBoundariesSizeStats": {
+      "totalRawBytes": 750349163,
+      "totalSimplifiedBytes": 46006591,
+      "compressionRatio": 0.0613
+    }
+  }
+}

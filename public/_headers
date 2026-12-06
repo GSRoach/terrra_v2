@@ -1,0 +1,10 @@
+/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/flags/*
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: image/svg+xml; charset=utf-8
+
+/maplibre-worker.mjs
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: text/javascript; charset=utf-8
